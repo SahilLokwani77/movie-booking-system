@@ -1,93 +1,82 @@
-#  CineBook – Movie Booking System
+# CineBook – Movie Booking System
 
-CineBook is a frontend movie ticket booking web application made using React, Node.js, Express.
+CineBook is a **full-stack** movie ticket booking web application built with React, Node.js, Express and MongoDB.
 
-This project allows users to browse movies, select theatres and seats, make bookings, and view booking history in a modern UI.
+It lets users browse movies, select a theatre and seats, make bookings and view their booking history in a responsive dark-themed UI.
 
----
-
-##  Features
-
-* User Login & Register UI
-* Browse Movies
-* Theatre Selection
-* Seat Booking System
-* Payment UI
-* Booking Confirmation
-* My Bookings Section
-* MongoDB Database Integration
-* Responsive Dark Theme UI
+🔗 **Live Demo:** <add-your-deployed-link-here>
 
 ---
 
-##  Tech Stack
+## Features
 
-### Frontend
-
-* React.js
-* Vite
-* JavaScript
-* CSS Inline Styling
-
-### Backend
-
-* Node.js
-* Express.js
-* MongoDB
-* Mongoose
+- Login & Register UI
+- Browse Movies
+- Theatre Selection
+- Interactive Seat Booking
+- Payment UI
+- Booking Confirmation
+- My Bookings (booking history)
+- MongoDB Atlas integration for storing bookings
+- Responsive Dark Theme UI
 
 ---
 
-## 📂 Project Structure
+## Tech Stack
 
-```bash
-movie-app/
+**Frontend:** React.js, Vite, JavaScript, CSS
+
+**Backend:** Node.js, Express.js
+
+**Database:** MongoDB Atlas, Mongoose
+
+---
+
+## Project Structure
+
+```
+movie-booking-system/
 │
 ├── backend/
 │   ├── models/
 │   ├── routes/
 │   ├── server.js
-│   └── .env
+│   └── .env            (not committed)
 │
 ├── src/
 │   ├── App.jsx
 │   └── components/
 │
+├── public/
+├── index.html
 ├── package.json
+├── vite.config.js
 └── README.md
 ```
 
 ---
 
-## ⚙️ Installation
+## Getting Started
 
-### 1. Clone Repository
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/SahilLokwani77/movie-booking-system.git
+cd movie-booking-system
 ```
 
----
-
-### 2. Frontend Setup
+### 2. Run the frontend
 
 ```bash
-cd movie-app
 npm install
 npm run dev
 ```
 
-Frontend runs on:
+The frontend runs on `http://localhost:5173`
 
-```bash
-http://localhost:5173
-```
+### 3. Run the backend
 
----
-
-### 3. Backend Setup
-
-Open another terminal:
+Open a second terminal:
 
 ```bash
 cd backend
@@ -95,52 +84,41 @@ npm install
 npx nodemon server.js
 ```
 
-Backend runs on:
+The backend runs on `http://localhost:5000`
 
-```bash
-http://localhost:5000
+### 4. Environment variables
+
+Create a `.env` file inside the `backend` folder:
+
 ```
-
----
-
-##  Environment Variables
-
-Create `.env` file inside backend folder:
-
-```env
 MONGO_URI=your_mongodb_connection_string
 ```
 
 ---
 
-## 💾 Database
+## Database
 
-MongoDB Atlas is used for storing booking data.
+MongoDB Atlas is used to store booking data.
 
 Collections:
-
-* bookings
-
----
-
-##  Future Improvements
-
-* Real Authentication
-* Razorpay/Stripe Payment Integration
-* Admin Dashboard
-* Movie API Integration
-* Email Ticket Confirmation
+- `bookings`
 
 ---
 
-## Screenshots 📸
-<img width="1405" height="902" alt="Screenshot 2026-05-12 135302" src="https://github.com/user-attachments/assets/fbec0223-80a8-4c52-af78-13a7c3bf1fac" />
-<img width="1407" height="916" alt="Screenshot 2026-05-12 135330" src="https://github.com/user-attachments/assets/b964228f-7e35-4424-b2db-8e7a79bcefb3" />
-<img width="1406" height="905" alt="Screenshot 2026-05-12 135345" src="https://github.com/user-attachments/assets/d26249c5-000e-43d0-b65d-cfd8d4ef6b59" />
-<img width="1407" height="905" alt="Screenshot 2026-05-12 135351" src="https://github.com/user-attachments/assets/2dfeb7a1-3dc7-40dc-b310-55ef64cb55a6" />
-<img width="1368" height="901" alt="Screenshot 2026-05-12 135403" src="https://github.com/user-attachments/assets/c5455628-e0fd-4980-a20b-37bfc33c0e40" />
+## Future Improvements
 
-Made by Sahil Lokwani
+- Real authentication (JWT)
+- Razorpay / Stripe payment integration
+- Admin dashboard
+- Movie API integration
+- Email ticket confirmation
 
-GitHub:
-https://github.com/SahilLokwani77
+---
+
+## Screenshots
+
+(Purane README ka Screenshots wala poora section yahan waise hi rehne do)
+
+---
+
+Made by [Sahil Lokwani](https://github.com/SahilLokwani77)
